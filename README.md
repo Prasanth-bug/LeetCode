@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/Prasanth-bug/LeetCode/tree/master/0415-add-strings) |
 | [0598-range-addition-ii](https://github.com/Prasanth-bug/LeetCode/tree/master/0598-range-addition-ii) |
 | [0728-self-dividing-numbers](https://github.com/Prasanth-bug/LeetCode/tree/master/0728-self-dividing-numbers) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Prasanth-bug/LeetCode/tree/master/0779-k-th-symbol-in-grammar) |
 | [1025-divisor-game](https://github.com/Prasanth-bug/LeetCode/tree/master/1025-divisor-game) |
 ## Matrix
 |  |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/Prasanth-bug/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Prasanth-bug/LeetCode/tree/master/0231-power-of-two) |
 | [0371-sum-of-two-integers](https://github.com/Prasanth-bug/LeetCode/tree/master/0371-sum-of-two-integers) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Prasanth-bug/LeetCode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Newton's Method
 |  |
 | ------- |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Prasanth-bug/LeetCode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Prasanth-bug/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Prasanth-bug/LeetCode/tree/master/0231-power-of-two) |
+| [0779-k-th-symbol-in-grammar](https://github.com/Prasanth-bug/LeetCode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Stack
 |  |
 | ------- |
